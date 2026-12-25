@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahith Jangiti — AI Data Engineer</title>
+  <meta name="description" content="Portfolio of Sahith Jangiti — AI Data Engineer specializing in Databricks, PySpark, ClickHouse, Medallion Architectures, LangGraph, and Governed MCP AI Agents." />
+  <meta name="author" content="Sahith Jangiti" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sahith Jangiti — AI Data Engineer" />
+  <meta property="og:description" content="Production ETL/ELT pipelines on Databricks, PySpark & ClickHouse + governed LLM agents with LangGraph & MCP." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sahith Jangiti — AI Data Engineer" />
+  <meta name="twitter:description" content="Cut Databricks spend 6x, made bureau scrubbing 24x faster, and built 6 governed MCP servers." />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Sahith Jangiti Home">
+        <span class="brand-mark">SJ</span>
+        <span class="brand-text">Sahith<span class="accent">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#impact" class="nav-link">Impact</a>
+        <a href="#architecture" class="nav-link">Architecture</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="assets/Sahith_Jangiti_AI_Data_Engineer.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-primary nav-resume">
+          <span>Resume</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </a>
+
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Bengaluru, India · Open to AI &amp; Data Engineering Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building <span class="gradient-text">high-throughput lakehouses</span> &amp; governed AI agents.
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm <strong>Sahith Jangiti</strong>, an <strong>AI Data Engineer</strong> building production ETL/ELT pipelines, ClickHouse warehouses, and enterprise MCP + LangGraph agents. I cut Databricks spend <strong>6×</strong> and made manual bureau scrubbing <strong>24× faster</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/Sahith_Jangiti_AI_Data_Engineer.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <div class="hero-links">
+            <a href="https://www.linkedin.com/in/sahith-j" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+              </svg>
+              <span>linkedin.com/in/sahith-j</span>
+            </a>
+            <a href="https://github.com/sahithj1306" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+              </svg>
+              <span>github.com/sahithj1306</span>
+            </a>
+            <button type="button" class="social-chip copy-email-btn" data-email="sahithj1306@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>sahithj1306@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal / Profile Telemetry Card -->
+        <div class="hero-card reveal" aria-label="Engineering Telemetry Card">
+          <div class="terminal-bar">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">sahith@lakehouse — profile.yaml</span>
+            <span class="terminal-badge">LIVE</span>
+          </div>
+          <div class="terminal-body">
+<pre><code><span class="c-key">engineer</span>:
+  <span class="c-key">name</span>: <span class="c-str">"Sahith Jangiti"</span>
+  <span class="c-key">role</span>: <span class="c-str">"AI Data Engineer @ BuddyLoan"</span>
+  <span class="c-key">education</span>: <span class="c-str">"MSc Advanced CS, Strathclyde UK"</span>
+
+<span class="c-key">core_stack</span>:
+  - <span class="c-accent">Databricks</span> <span class="c-dim">(Workflows, DLT, Delta, Unity Catalog)</span>
+  - <span class="c-accent">PySpark</span> &amp; <span class="c-accent">ClickHouse</span> <span class="c-dim">(CDC, SCD Type 2, Star Schema)</span>
+  - <span class="c-accent">LangGraph</span> &amp; <span class="c-accent">FastMCP</span> <span class="c-dim">(RBAC, PII Masking, HITL)</span>
+  - <span class="c-accent">Airflow</span>, <span class="c-accent">GCP</span>, <span class="c-accent">FastAPI</span>, <span class="c-accent">Superset</span>
+
+<span class="c-key">production_impact</span>:
+  <span class="c-key">bureau_scrubbing</span>: <span class="c-ok">"3 days → 3 hrs (24× faster)"</span>
+  <span class="c-key">databricks_spend</span>: <span class="c-ok">"6× reduction via tuning"</span>
+  <span class="c-key">lender_mis_scale</span>: <span class="c-ok">"80+ partners (YAML-driven)"</span>
+  <span class="c-key">governed_mcp</span>: <span class="c-ok">"6 servers + PII masking proxy"</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Metrics Strip -->
+    <section class="section impact-section" id="impact">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="counter" data-target="24" data-suffix="×">0×</span></div>
+            <div class="metric-label">Faster Bureau Scrubbing</div>
+            <p class="metric-detail">3 days → 3 hrs via 25-task Databricks workflow</p>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="counter" data-target="6" data-suffix="×">0×</span></div>
+            <div class="metric-label">Lower Platform Spend</div>
+            <p class="metric-detail">Cluster right-sizing, Z-ORDER &amp; Delta OPTIMIZE</p>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="counter" data-target="80" data-suffix="+">0+</span></div>
+            <div class="metric-label">Lender Partners Scaled</div>
+            <p class="metric-detail">YAML-driven Medallion MIS &amp; FastAPI portal</p>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="counter" data-target="30" data-suffix="+">0+</span></div>
+            <div class="metric-label">Production Workflows</div>
+            <p class="metric-detail">12 daily jobs via Asset Bundles &amp; GitLab CI/CD</p>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="counter" data-target="85" data-suffix="%+">0%+</span></div>
+            <div class="metric-label">Disbursal Recall</div>
+            <p class="metric-detail">AI-assisted lending &amp; bureau-feature analytics</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Architecture Section -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">SYSTEMS THINKING</span>
+          <h2>End-to-End Lakehouse &amp; Agentic Architecture</h2>
+          <p class="section-desc">Click any layer below to inspect how I architect reliable, cost-efficient data platforms and governed LLM agents in production.</p>
+        </div>
+
+        <div class="arch-wrapper reveal">
+          <div class="arch-pipeline" role="tablist" aria-label="Architecture layers">
+            <button type="button" class="arch-node active" role="tab" aria-selected="true" data-layer="ingest">
+              <span class="arch-step">01</span>
+              <span class="arch-name">Ingestion &amp; CDC</span>
+              <span class="arch-mini">MySQL · Experian · APIs</span>
+            </button>
+            <span class="arch-arrow" aria-hidden="true">→</span>
+            <button type="button" class="arch-node" role="tab" aria-selected="false" data-layer="lakehouse">
+              <span class="arch-step">02</span>
+              <span class="arch-name">Databricks Lakehouse</span>
+              <span class="arch-mini">Bronze · Silver · Gold</span>
+            </button>
+            <span class="arch-arrow" aria-hidden="true">→</span>
+            <button type="button" class="arch-node" role="tab" aria-selected="false" data-layer="warehouse">
+              <span class="arch-step">03</span>
+              <span class="arch-name">ClickHouse &amp; BI</span>
+              <span class="arch-mini">Star Schema · Superset</span>
+            </button>
+            <span class="arch-arrow" aria-hidden="true">→</span>
+            <button type="button" class="arch-node" role="tab" aria-selected="false" data-layer="agents">
+              <span class="arch-step">04</span>
+              <span class="arch-name">Governed AI Agents</span>
+              <span class="arch-mini">6 MCP Servers · LangGraph</span>
+            </button>
+          </div>
+
+          <div class="arch-detail-panel" id="archDetail" role="tabpanel">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">EXPERIENCE</span>
+          <h2>Production Engineering Track Record</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <div class="timeline-head">
+              <div>
+                <h3 class="role-title">Data Engineer</h3>
+                <div class="company-line">
+                  <span class="company-name">BuddyLoan (Verse Innovation)</span>
+                  <span class="dot-sep">·</span>
+                  <span>Bengaluru, India</span>
+                </div>
+              </div>
+              <span class="date-pill">Sep 2025 – Present</span>
+            </div>
+
+            <div class="exp-highlights">
+              <div class="exp-item">
+                <span class="exp-tag">24× Speedup</span>
+                <p>Rebuilt manual bureau scrubbing as a <strong>25-task Databricks workflow</strong>, cutting turnaround from <strong>3 days to 3 hours</strong> — covering Parquet prep, data quality checks, feature engineering, XGBoost scoring, four-lender stamping, and secure SFTP delivery.</p>
+              </div>
+              <div class="exp-item">
+                <span class="exp-tag">6× Cost Cut</span>
+                <p>Led the <strong>Databricks POC and team onboarding</strong>; right-sized job clusters and tuned Spark &amp; Delta tables (partitioning, <code>Z-ORDER</code>, <code>OPTIMIZE</code>), slashing platform spend <strong>6×</strong>.</p>
+              </div>
+              <div class="exp-item">
+                <span class="exp-tag">30 Workflows</span>
+                <p>Own <strong>~30 Databricks jobs (12 running daily)</strong> for bureau ingestion, lender API integrations, master-data sync, and MIS/cost reporting — deployed via <strong>Databricks Asset Bundles</strong> and <strong>GitLab CI/CD</strong>.</p>
+              </div>
+              <div class="exp-item">
+                <span class="exp-tag">CDC &amp; SCD2</span>
+                <p>Engineered MySQL/Databricks-to-ClickHouse incremental syncs and CDC (<code>MERGE INTO</code>, SCD Type 2) with table-level watermarks, AES decryption, and idempotent reruns, including Experian bureau data.</p>
+              </div>
+              <div class="exp-item">
+                <span class="exp-tag">Data Modeling</span>
+                <p>Built <strong>star-schema data models</strong> (fact &amp; dimension tables) for lending-funnel and telemetry analytics in ClickHouse; maintained schema registries and DBML documentation.</p>
+              </div>
+              <div class="exp-item">
+                <span class="exp-tag">Automation</span>
+                <p>Automated lender deduplication: Gmail-triggered nightly jobs call partner APIs, update dedup flags, notify stakeholders, and publish results to ClickHouse.</p>
+              </div>
+            </div>
+
+            <div class="card-tags">
+              <span>Databricks</span><span>PySpark</span><span>Delta Lake</span><span>ClickHouse</span><span>Airflow</span><span>MySQL</span><span>GCP</span><span>XGBoost</span><span>GitLab CI/CD</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="eyebrow">FEATURED WORK</span>
+            <h2>AI &amp; Data Engineering Projects</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="ai">Agentic AI &amp; MCP</button>
+            <button type="button" class="filter-btn" data-filter="data">Data Platforms</button>
+            <button type="button" class="filter-btn" data-filter="analytics">Analytics</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-badge ai">Agentic AI · Governance</span>
+              <span class="project-metric">6 MCP Servers · HITL</span>
+            </div>
+            <h3>Governed MCP Access &amp; Agentic Incident Response</h3>
+            <p class="project-desc">
+              Built six production MCP servers connecting AI agents to <strong>Databricks, ClickHouse, Superset, and GCS</strong> with RBAC, read-only ClickHouse enforcement, and a central <strong>PII masking proxy</strong> hiding PAN, Aadhaar, and sensitive fields before they ever reach the LLM.
+            </p>
+            <div class="mini-flow">
+              <span>Google Chat</span><i>→</i><span>LangGraph Bot</span><i>→</i><span>PII Proxy + MCP</span><i>→</i><span>Human Approval</span><i>→</i><span>Job Repair</span>
+            </div>
+            <p class="project-sub">
+              Paired with a LangGraph Google Chat bot that diagnoses Databricks job failures, proposes targeted fixes, and executes repairs only after explicit human approval.
+            </p>
+            <div class="card-tags">
+              <span>LangGraph</span><span>FastMCP</span><span>RBAC</span><span>PII Masking</span><span>Databricks</span><span>ClickHouse</span><span>Google Chat</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="data">
+            <div class="project-top">
+              <span class="project-badge data">Data Platform · Medallion</span>
+              <span class="project-metric">80+ Lender Partners</span>
+            </div>
+            <h3>Configuration-Driven Lender MIS Platform</h3>
+            <p class="project-desc">
+              Architected a reusable <strong>Airflow → Databricks → ClickHouse</strong> medallion pipeline (raw Bronze, validated Silver, enriched Gold) powered by declarative <strong>YAML lender mappings</strong>, scaling seamlessly to 80+ lender partners.
+            </p>
+            <div class="mini-flow">
+              <span>FastAPI Portal</span><i>→</i><span>YAML Config</span><i>→</i><span>Airflow + Databricks</span><i>→</i><span>ClickHouse Gold</span>
+            </div>
+            <p class="project-sub">
+              Shipped a FastAPI self-serve portal enabling business analysts to onboard new lenders and publish schema mappings with zero engineering bottlenecks.
+            </p>
+            <div class="card-tags">
+              <span>Airflow</span><span>Databricks</span><span>ClickHouse</span><span>Medallion</span><span>FastAPI</span><span>YAML</span><span>Delta Lake</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="data">
+            <div class="project-top">
+              <span class="project-badge data">Lakehouse · ML Pipeline</span>
+              <span class="project-metric">24× Faster · 25 Tasks</span>
+            </div>
+            <h3>Automated Bureau Scrub-to-Lender Engine</h3>
+            <p class="project-desc">
+              Transformed a slow 3-day manual bureau scrubbing workflow into an orchestrated <strong>25-task Databricks pipeline</strong> completing in 3 hours — integrating Parquet prep, automated DQ checks, feature engineering, XGBoost scoring, four-lender stamping, and SFTP delivery.
+            </p>
+            <div class="mini-flow">
+              <span>Bureau Raw</span><i>→</i><span>DQ + Features</span><i>→</i><span>XGBoost Score</span><i>→</i><span>4-Lender Stamp</span><i>→</i><span>SFTP</span>
+            </div>
+            <p class="project-sub">
+              Hardened with idempotent reruns, AES decryption, and Spark/Delta optimizations that lowered infrastructure cost by 6×.
+            </p>
+            <div class="card-tags">
+              <span>Databricks Workflows</span><span>PySpark</span><span>XGBoost</span><span>Parquet</span><span>SFTP</span><span>Delta Lake</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="analytics ai">
+            <div class="project-top">
+              <span class="project-badge analytics">AI Analytics · BI</span>
+              <span class="project-metric">&gt;85% Disbursal Recall</span>
+            </div>
+            <h3>AI-Assisted Lending Analytics</h3>
+            <p class="project-desc">
+              Built agentic analytical workflows for <strong>lead-drop segmentation, lender rejection analysis, and bureau-feature cuts</strong> that keep disbursal recall above 85%.
+            </p>
+            <div class="mini-flow">
+              <span>Agent Query</span><i>→</i><span>ClickHouse Star Schema</span><i>→</i><span>Superset Cross-Check</span><i>→</i><span>Recall &gt;85%</span>
+            </div>
+            <p class="project-sub">
+              Automated metric verification cross-checking Apache Superset executive dashboards directly against ClickHouse star-schema tables.
+            </p>
+            <div class="card-tags">
+              <span>LLM Tool Calling</span><span>ClickHouse</span><span>Apache Superset</span><span>Star Schema</span><span>SQL</span><span>Python</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">TECHNICAL ARSENAL</span>
+          <h2>Skills &amp; Technologies</h2>
+          <p class="section-desc">Focused on modern lakehouse engineering, analytical warehousing, and safe enterprise AI integration.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>Programming</h3>
+            <div class="pill-wrap">
+              <span>Python</span><span>SQL (Window Functions, CTEs)</span><span>Query Optimization</span><span>PySpark</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Data Engineering &amp; Lakehouse</h3>
+            <div class="pill-wrap">
+              <span>Databricks Workflows</span><span>Delta Live Tables</span><span>Delta Lake</span><span>Unity Catalog</span><span>Apache Spark</span><span>Apache Airflow</span><span>ClickHouse</span><span>MySQL</span><span>Pandas</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Agentic AI &amp; MCP</h3>
+            <div class="pill-wrap">
+              <span>LangGraph</span><span>LangChain</span><span>MCP (FastMCP)</span><span>Databricks Genie</span><span>Databricks AI Assistant</span><span>LLM Tool Calling</span><span>Human-in-the-Loop</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Data Modeling</h3>
+            <div class="pill-wrap">
+              <span>Medallion Architecture</span><span>Star Schema</span><span>Dimensional Modeling</span><span>SCD Type 2</span><span>DBML</span><span>Schema Registries</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Cloud, DevOps &amp; APIs</h3>
+            <div class="pill-wrap">
+              <span>GCP (GCS, Cloud Run)</span><span>Docker</span><span>Git</span><span>GitLab CI/CD</span><span>Databricks Asset Bundles</span><span>FastAPI</span><span>REST APIs</span><span>SFTP</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>BI, Governance &amp; Practices</h3>
+            <div class="pill-wrap">
+              <span>Apache Superset</span><span>Spark &amp; Delta Tuning</span><span>Z-ORDER &amp; OPTIMIZE</span><span>CDC &amp; Incremental ETL</span><span>Data Quality</span><span>Idempotency</span><span>RBAC</span><span>PII Masking</span><span>Snowflake</span><span>Azure Data Factory</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">EDUCATION</span>
+          <h2>Academic Background</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <div class="edu-meta">
+              <span class="date-pill">Jan 2023 – Jan 2024</span>
+              <span class="edu-loc">Glasgow, UK</span>
+            </div>
+            <h3>MSc, Advanced Computer Science</h3>
+            <p class="edu-school">University of Strathclyde</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-meta">
+              <span class="date-pill">2017 – 2021</span>
+              <span class="edu-loc">India</span>
+            </div>
+            <h3>B.Tech, Electronics &amp; Communication Engineering</h3>
+            <p class="edu-school">Vaagdevi Engineering College</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="eyebrow">LET'S CONNECT</span>
+          <h2>Ready to build scalable data platforms or AI workflows?</h2>
+          <p class="contact-desc">
+            I'm based in Bengaluru and open to impactful <strong>AI Data Engineer</strong> and <strong>Data Platform Engineer</strong> roles. Reach out directly via email or LinkedIn.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:sahithj1306@gmail.com" class="btn btn-primary">
+              <span>Email Me</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary copy-email-btn" data-email="sahithj1306@gmail.com">
+              <span>Copy Email</span>
+            </button>
+            <a href="https://www.linkedin.com/in/sahith-j" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>LinkedIn Profile</span>
+            </a>
+            <a href="https://github.com/sahithj1306" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>GitHub</span>
+            </a>
+            <a href="assets/Sahith_Jangiti_AI_Data_Engineer.pdf" target="_blank" rel="noopener" class="btn btn-ghost">
+              <span>View Resume PDF</span>
+            </a>
+          </div>
+
+          <div class="contact-meta">
+            <span><strong>Email:</strong> sahithj1306@gmail.com</span>
+            <span class="dot-sep">·</span>
+            <span><strong>Phone:</strong> +91 90147 15404</span>
+            <span class="dot-sep">·</span>
+            <span><strong>Location:</strong> Bengaluru, India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Sahith Jangiti. Built with clean HTML, CSS &amp; JS — zero bloat.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
