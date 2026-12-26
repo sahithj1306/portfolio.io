@@ -125,7 +125,7 @@
 
   // 5. Project Filter Tabs
   const filterBtns = document.querySelectorAll(".filter-btn");
-  const projectCards = document.querySelectorAll(".project-card");
+  const projectCards = document.querySelectorAll("#projects .project-card");
 
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
